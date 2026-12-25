@@ -1,4 +1,4 @@
-# HiSkill
+# HiSkill: Empowering LLM Agents with Hierarchical Skill Graphs
 
 ## Layout
 
